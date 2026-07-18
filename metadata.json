@@ -1,0 +1,6 @@
+{
+  "name": "Wubete Hotel & Restaurant",
+  "description": "The official guest portal for Wubete Hotel and Restaurant in Arba Minch, Ethiopia. Browse our famous Ethiopian & foreign dishes, reserve cozy rooms, and book dining tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
